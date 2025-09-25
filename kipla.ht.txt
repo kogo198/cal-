@@ -1,0 +1,17 @@
+//program that accepts two integers display e resultof diving the first by the secondto three decimal places
+#include <stdio.h>
+int main(){
+    int num1,num2;
+    float result;
+    //user input
+    printf("enter two integers\n");
+    scanf("%d%d",&num1,&num2);
+
+    //dividing the first by the second
+    result=(float)num1/num2;
+
+    //displaying the result to three decimal places
+    printf("the result of dividing %d by %d is %.3f\n",num1,num2,result);
+    
+    return 0;
+}
